@@ -1,16 +1,19 @@
-## Hi there 👋
+<a href="https://portfolioquan.vercel.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.svg">
+    <img src="banner.svg" width="100%" alt="Ngô Nhật Quân, over a real EEG recording that falls asleep and wakes up again">
+  </picture>
+</a>
 
-<!--
-**quanuiter/quanuiter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build models that read brainwaves and Vietnamese, then I go looking for where they break.
 
-Here are some ideas to get you started:
+AI engineer intern at Bosch, and before that at AI POWER. I study Information Systems at UIT, VNU-HCM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Spend a night on my portfolio](https://portfolioquan.vercel.app/)** or [write to me](mailto:ngonhatquan27@gmail.com)
+
+<a href="https://github.com/quanuiter/SleepTCN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="sleeptcn-still.svg"><img src="sleeptcn.svg" width="49%" alt="SleepTCN scores a night of sleep in 1.46 seconds, the baseline in 4.55"></picture></a>
+<a href="https://github.com/quanuiter/NLI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="nli-still.svg"><img src="nli.svg" width="49%" alt="NLI: PhoBERT falls from 76.6% on ordinary sentence pairs to 28.0% on trap pairs, below random guessing at 33.3%"></picture></a>
+
+**[SleepTCN](https://github.com/quanuiter/SleepTCN)** reads one EEG channel and scores a whole night of sleep. **[NLI](https://github.com/quanuiter/NLI)** asks whether language models understand Vietnamese or just match words.
+
+<sub>The trace is real sleep EEG from Sleep-EDF Expanded (PhysioNet, ODC-By).</sub>
