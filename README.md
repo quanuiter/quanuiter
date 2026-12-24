@@ -1,9 +1,11 @@
+<p>
 <a href="https://portfolioquan.vercel.app/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/quanuiter/quanuiter/main/banner-still.svg">
     <img src="https://raw.githubusercontent.com/quanuiter/quanuiter/main/banner.svg" width="100%" alt="Ngô Nhật Quân, over a real EEG recording that falls asleep and wakes up again">
   </picture>
 </a>
+</p>
 
 I build models that read brainwaves and Vietnamese, then I go looking for where they break.
 
