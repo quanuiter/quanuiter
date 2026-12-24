@@ -16,6 +16,6 @@ AI engineer intern at Bosch, and before that at AI POWER. I study Information Sy
 <a href="https://github.com/quanuiter/SleepTCN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/quanuiter/quanuiter/main/sleeptcn-still.svg"><img src="https://raw.githubusercontent.com/quanuiter/quanuiter/main/sleeptcn.svg" width="49%" alt="SleepTCN scores a night of sleep in 1.46 seconds, the baseline in 4.55"></picture></a>
 <a href="https://github.com/quanuiter/NLI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/quanuiter/quanuiter/main/nli-still.svg"><img src="https://raw.githubusercontent.com/quanuiter/quanuiter/main/nli.svg" width="49%" alt="NLI: PhoBERT falls from 76.6% on ordinary sentence pairs to 28.0% on trap pairs, below random guessing at 33.3%"></picture></a>
 
-**[SleepTCN](https://github.com/quanuiter/SleepTCN)** reads one EEG channel and scores a whole night of sleep. **[NLI](https://github.com/quanuiter/NLI)** asks whether language models understand Vietnamese or just match words.
+**[SleepTCN](https://github.com/quanuiter/SleepTCN)** reads one EEG channel and scores a whole night of sleep, and you can **[try it live](https://sleeptcn.streamlit.app/)**. **[NLI](https://github.com/quanuiter/NLI)** asks whether language models understand Vietnamese or just match words.
 
 <sub>The trace is real sleep EEG from Sleep-EDF Expanded (PhysioNet, ODC-By).</sub>
